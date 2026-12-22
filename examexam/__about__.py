@@ -25,7 +25,6 @@ __dependencies__ = [
     "rtoml>=0.14.0; python_version >= '3.15'",
     "tomli-w>=1.2.0; python_version >= '3.15'",
     "scipy",
-    "orjson",
     "argcomplete",
     "packaging",
     "do_i_need_to_upgrade>=0.1.0",
