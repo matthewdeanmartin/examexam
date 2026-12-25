@@ -1028,8 +1028,7 @@ dependencies = [
 web = [
     { name = "fastapi" },
     { name = "python-multipart" },
-    { name = "uvicorn" },
-    { name = "uvicorn", extra = ["standard"], marker = "python_full_version < '3.15'" },
+    { name = "uvicorn", extra = ["standard"] },
 ]
 
 [package.dev-dependencies]
@@ -1106,8 +1105,7 @@ requires-dist = [
     { name = "rtoml", marker = "python_full_version >= '3.15'", specifier = ">=0.14.0" },
     { name = "scipy" },
     { name = "tomli-w", marker = "python_full_version >= '3.15'", specifier = ">=1.2.0" },
-    { name = "uvicorn", marker = "python_full_version >= '3.15' and extra == 'web'", specifier = ">=0.30.0" },
-    { name = "uvicorn", extras = ["standard"], marker = "python_full_version < '3.15' and extra == 'web'", specifier = ">=0.30.0" },
+    { name = "uvicorn", extras = ["standard"], marker = "extra == 'web'", specifier = ">=0.30.0" },
 ]
 provides-extras = ["web"]
 

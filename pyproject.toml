@@ -52,8 +52,7 @@ examexam = "examexam.__main__:main"
 [project.optional-dependencies]
 web = [
     "fastapi>=0.115.0",
-    "uvicorn[standard]>=0.30.0; python_version < '3.15'",
-    "uvicorn>=0.30.0; python_version >= '3.15'",
+    "uvicorn[standard]>=0.30.0",
     "python-multipart>=0.0.9",
 ]
 

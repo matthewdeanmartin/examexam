@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - A validation response that can't be parsed after retries is now recorded as "inconclusive" and excluded from the score, instead of silently counting as a wrong answer
 - `Router` now raises `FatalConversationError` instead of calling `sys.exit()`, so a bad provider/model no longer kills the whole process
 - Removed the non-functional Bedrock/Mistral/Cohere/Meta/AI21 mock provider, which previously fabricated exam content silently instead of calling a real API
+- On Python 3.15, the `web` extra installs the same faster server components as on other versions.
 
 ### Fixed
 - Exam scoring now compares selected options by identity instead of text, fixing undefined behavior when two options in a question share identical text
