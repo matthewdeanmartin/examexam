@@ -11,6 +11,8 @@ A CLI for **creating**, **validating**, **studying for**, and **taking** multipl
 ![Release](https://img.shields.io/pypi/v/examexam)
 ](https://pypi.org/project/examexam/)
 
+![A graded map-scale question shows the selected answer of one kilometre and the explanation for each option.](https://raw.githubusercontent.com/matthewdeanmartin/examexam/main/landing/static/screenshots/answer-feedback.png)
+
 ______________________________________________________________________
 
 ## Install
