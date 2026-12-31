@@ -12,7 +12,7 @@ __all__ = [
 ]
 
 __title__ = "examexam"
-__version__ = "0.1.9"
+__version__ = "0.2.0"
 __description__ = (
     "Let LLM generate tests, validate test, and then you take them. Useful for certs."
 )

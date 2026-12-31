@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "tag": "v0.2.0",
+  "version": "0.2.0",
+  "base_sha": "eebac035f837323458f2135d31dd60ad18f39025",
+  "component": "default",
+  "repository": "matthewdeanmartin/examexam",
+  "release_id": null,
+  "tag_sha": "",
+  "changelog": "CHANGELOG.md",
+  "version_files": [
+    "pyproject.toml",
+    "examexam/__about__.py",
+    "uv.lock"
+  ]
+}
